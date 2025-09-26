@@ -1,0 +1,1 @@
+C:\Users\ACER\Documents\MyPortfolioApp\MyPortfolioApp\MyPortfolioApp.csproj;x64
